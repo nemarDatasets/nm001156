@@ -17,7 +17,7 @@
     "https://doi.org/10.1371/journal.pone.0146282",
     "https://doi.org/10.5281/zenodo.30084"
   ],
-  "Version": "1.0.7",
+  "Version": "1.0.8",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "This study was approved by the Local Ethics Committee at Mazloum Hospital, Lebanon. Subjects provided written informed consent before their participation."

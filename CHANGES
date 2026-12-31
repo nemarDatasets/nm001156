@@ -1,3 +1,6 @@
+1.0.8	2026-12-24
+  - README: new section "Spelled characters per session" with the 14 characters of each session from the source Description.txt and the run layout of the events.tsv files (receipt in code/receipts). Version 1.0.7 -> 1.0.8.
+
 1.0.7	2026-12-21
   - Replaced abridged CC0 excerpt with full official CC0-1.0 legal code in LICENSE.
   - Standardized numeric event value codes 1-to-1 (`1`..`12` for `Comment/0`..`Comment/11`) across all 37 `*_events.tsv` files and added `value.Levels` in `events.json`.
