@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "EEG data for P300 speller",
-  "description": "Raw 19-channel scalp EEG recordings from 10 healthy right-handed adults operating a 5x6 Arabic-letter visual P300 speller at Mazloum Hospital, Tripoli, Lebanon. The dataset comprises 39 sessions across up to four sessions per participant. Early sessions presented separate characters and later sessions presented complete words. It supports research on P300-based brain-computer interfaces and brain connectivity features.",
-  "methods_description": "EEG was recorded with a 19-channel NicoletOne system using the international 10-20 montage, a forehead ground, impedance below 5 kΩ, a 500 Hz sampling rate and a 0.1-80 Hz hardware bandpass. The speller used a 5x6 Arabic-alphabet matrix with 11 row/column intensifications repeated 15 times per character, a 150 ms flash and a 250 ms inter-stimulus interval.",
+  "description": "Raw 19-channel scalp EEG recordings from 10 healthy right-handed adults operating a 5x6 Arabic-letter visual P300 speller at Mazloum Hospital, Tripoli, Lebanon. The dataset comprises 39 sessions across up to four sessions per subject, spelling separate characters in sessions 1-2 and complete Arabic words in sessions 3-4. It is a BIDS conversion of the original Zenodo release and supports research on P300-based brain-computer interfaces and functional connectivity features.",
+  "methods_description": "EEG was recorded with a 19-channel NicoletOne system using the international 10-20 montage, a forehead ground, impedance below 5 kΩ, a 500 Hz sampling rate and a 0.1-80 Hz hardware bandpass. The speller used 11 row/column intensifications repeated 15 times per character, with a 150 ms flash and a 250 ms inter-stimulus interval. Each session had 14 runs, one character per run. Data were converted from EEGLAB .set to BrainVision format.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,7 +20,10 @@
       "term": "P300 speller"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "event-related potentials"
@@ -29,19 +32,7 @@
       "term": "Arabic letters"
     },
     {
-      "term": "functional connectivity"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Event-Related Potentials, P300",
-      "subject_scheme": "MeSH"
+      "term": "visual stimulation"
     }
   ],
   "related_identifiers": [
@@ -63,7 +54,7 @@
     {
       "identifier": "10.1371/journal.pone.0146282",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -79,10 +70,10 @@
     ".html",
     ".json",
     ".md",
+    ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "f5e84e882c22064161d66741f1688faf7d34c8d92f6070a15e99d07cf004be69"
+  "source_hash": "7e71a1175d35e3b25f9e41766cc8b0b824bcd941adaf9974c4195b98280dc863"
 }
